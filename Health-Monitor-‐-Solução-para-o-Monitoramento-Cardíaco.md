@@ -22,7 +22,7 @@ O Health Monitor oferece uma solução para o monitoramento cardíaco, com funci
 
 ## Gestão de Configuração
 
-- **Controle de Versão:** Utilizaremos Git para o controle de versão, garantindo que todas as mudanças no código sejam rastreadas e gerenciadas eficientemente.
+- **Controle de Versão:** Será utilizado o Git para o controle de versão, garantindo que todas as mudanças no código sejam rastreadas e gerenciadas eficientemente.
 - **Fluxo de Trabalho:** O desenvolvimento será orientado a features, com cada nova funcionalidade sendo desenvolvida em uma branch específica, que será mergeada com a branch principal após homologação e aprovação.
 - **Gestão de Demandas:** A gestão de tarefas será feita via Jira, onde cada nova demanda será acompanhada desde a sua criação até a implementação final.
 - **Publicação:** As releases estáveis serão publicadas através de pipelines de CI/CD automatizadas, garantindo um processo de deploy eficiente e seguro na AWS.

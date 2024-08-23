@@ -1,5 +1,3 @@
-# Health Monitor - Solução para o Monitoramento Cardíaco
-
 ## Visão Geral
 
 O **Health Monitor** é uma solução projetada para oferecer suporte essencial a pacientes com condições cardiovasculares e aos profissionais de saúde. Através de um dispositivo IoT portátil e um aplicativo móvel, o Health Monitor permite a coleta, análise e visualização de dados, garantindo que irregularidades sejam detectadas, possibilitando intervenções rápidas e eficazes.

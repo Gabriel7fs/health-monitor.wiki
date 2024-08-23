@@ -17,8 +17,7 @@ O Health Monitor oferece uma solução para o monitoramento cardíaco, com funci
 - **Monitoramento de Sinais Vitais:** Medição constante da frequência cardíaca e dos níveis de oxigênio no sangue, garantindo que os usuários tenham acesso a informações atualizadas sobre sua saúde.
 - **Detecção e Notificação de Anomalias:** O sistema é projetado para identificar batimentos cardíacos anormais e enviar alertas imediatos tanto para o usuário quanto para os contatos de emergência cadastrados, permitindo uma resposta rápida a qualquer situação crítica.
 - **Acompanhamento Remoto:** Médicos e familiares podem monitorar os sinais vitais do paciente à distância, permitindo intervenções conforme necessário e oferecendo tranquilidade aos cuidadores.
-- **Aplicativo Móvel Intuitivo:** A integração com um aplicativo móvel facilita o acesso aos dados e configurações.
-- **Conformidade com Padrões de Segurança:** O Health Monitor é desenvolvido em conformidade com as regulamentações de saúde, garantindo que todos os dados sejam tratados com segurança e privacidade.
+- **Aplicativo Móvel:** A integração com um aplicativo móvel facilita o acesso aos dados e monitoramento.
 
 ## Gestão de Configuração
 

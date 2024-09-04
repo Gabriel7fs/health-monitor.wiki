@@ -21,7 +21,7 @@ estrutura interna de cada contêiner.
 
 O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que ilustra como as entidades em um sistema interagem entre si. Ele é amplamente utilizado no design de bancos de dados, pois oferece uma maneira clara e organizada de descrever a estrutura de um sistema, mostrando as entidades envolvidas, seus atributos, e os relacionamentos entre essas entidades.
 
-![DER](https://github.com/user-attachments/assets/c0ea6d78-dcd6-4e24-b65a-843591034648)
+![DER](https://github.com/user-attachments/assets/d3c866ec-1014-45c7-9bfb-0966c4a47c4f)
 
 **1. Entidade Paciente**
 

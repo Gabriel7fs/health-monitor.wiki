@@ -14,13 +14,13 @@ O desenvolvimento seguiu o fluxo de trabalho **GitFlow**, o que garantiu uma org
 
 O quadro Scrum foi organizado nas seguintes colunas:
 
-### TO DO
+### TO DO: Nesta coluna são listadas as features e tarefas que ainda não foram iniciadas. Elas são organizadas e priorizadas com base nas necessidades do projeto e nas user stories definidas.
 
-### EM DESENVOLVIMENTO
+### EM DESENVOLVIMENTO: Aqui ficam as tarefas que estão atualmente sendo desenvolvidas pelo desenvolvedor.
 
-### TESTE
+### TESTE: Após a conclusão do desenvolvimento de uma tarefa, ela é movida para esta coluna. Neste estágio, as funcionalidades estão passando por uma fase de testes.
 
-### CONCLUÍDO
+### CONCLUÍDO: Essa coluna é reservada para tarefas que já foram finalizadas, testadas e validadas. A tarefa nesta coluna já foi integrada ao código base da branch main ou develop, dependendo da estratégia de release, e está pronta para ser usada ou liberada em produção.
 
 ---
 

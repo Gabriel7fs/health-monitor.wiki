@@ -26,4 +26,4 @@ O quadro Scrum foi organizado nas seguintes colunas:
 
 ---
 
-A adoção do **GitFlow** em conjunto com a metodologia **Scrum** garantiu um desenvolvimento bem controlado e integrado, permitindo que novas funcionalidades fossem incorporadas de forma contínua e controlada, com alta visibilidade do progresso e controle de qualidade.
+A adoção do **GitFlow** em conjunto com a metodologia **Scrum** garante um desenvolvimento bem controlado e integrado, permitindo que novas funcionalidades fossem incorporadas de forma contínua e controlada, com alta visibilidade do progresso e controle de qualidade.

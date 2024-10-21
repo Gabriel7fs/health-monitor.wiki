@@ -109,3 +109,7 @@ Para gerar um APK (Android Package) da sua aplicação Ionic, siga os passos aba
 
 - Após gerar o APK, você pode testar o aplicativo em um dispositivo físico Android ou em um emulador, instalando diretamente o arquivo APK gerado.
 
+## Montando Sensor
+
+Coming soon
+

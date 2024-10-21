@@ -1,6 +1,6 @@
 # Organização do Projeto
 
-O projeto de **Monitoramento de Batimentos Cardíacos** foi estruturado seguindo a metodologia **Feature Driven Development** e gerenciado de forma incremental utilizando **Scrum**. As entregas foram definidas com base nas funcionalidades críticas do sistema, como a coleta de dados de pulso, conectividade IoT e notificações de emergência, todas gerenciadas através de um quadro **Scrum** no Jira.
+O projeto de **Monitoramento de Batimentos Cardíacos** foi estruturado seguindo o **framework Scrum**, devido à sua flexibilidade e capacidade de adaptação às mudanças. As entregas foram definidas com base nas funcionalidades críticas do sistema, como a coleta de dados de pulso, conectividade IoT e notificações de emergência, todas gerenciadas através de um quadro **Scrum** no Jira.
 
 O desenvolvimento seguiu o fluxo de trabalho **GitFlow**, o que garantiu uma organização eficiente e controle de versões ao longo do ciclo de desenvolvimento. O **GitFlow** divide o trabalho em diferentes *branches* para facilitar a gestão de funcionalidades, correções e lançamentos de versões. As principais *branches* usadas foram:
 

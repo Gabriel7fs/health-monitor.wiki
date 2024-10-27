@@ -12,6 +12,8 @@ interagem.
 
 ![ContainerNovo](https://github.com/user-attachments/assets/455c79d4-2168-4a79-9414-33f1e545011e)
 
+![ContainerIOT drawio](https://github.com/user-attachments/assets/a0c4c949-f10b-42cd-b6d8-b2bbe4362c84)
+
 * **Componente:** No nível de Componente, o modelo detalha a 
 estrutura interna de cada contêiner.
 
@@ -67,3 +69,35 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 * **Descrição:** Representa o relacionamento entre Paciente e Sensor. Um paciente pode possuir um ou mais sensores, e cada sensor está associado a um único paciente. No diagrama, isso é indicado pelo losango "Possui", que conecta Paciente e Sensor.
 
+# Casos de Uso
+
+![Caso_Uso_Final](https://github.com/user-attachments/assets/0feae329-bfa9-4f79-8f59-913e8c6a309b)
+
+
+**Atores**:
+- **Monitor**: Usuário responsável por visualizar os dados de batimentos e saturação e receber alertas em caso de irregularidades.
+- **Paciente**: Usuário que utiliza o sensor para coletar dados de frequência cardíaca e SpO2.
+- **Sistema**: Responsável por autenticar, validar contas, processar e exibir os dados.
+- **Dispositivo IoT**: Sensor que coleta os dados de batimentos cardíacos e saturação do sangue.
+
+**Principais Casos de Uso**:
+
+1. **Registrar-se e Validar Conta**:
+   - O monitor ou paciente realiza o registro, e o sistema inclui a validação da conta para garantir a autenticidade das informações.
+
+2. **Fazer Login e Autenticar**:
+   - Após o registro, o usuário pode fazer login. A autenticação é necessária para verificar as credenciais do usuário.
+
+3. **Acessar Monitor e Visualizar Dados**:
+   - O monitor pode acessar o sistema para visualizar os batimentos cardíacos e a saturação de um paciente.
+
+4. **Posicionar o Sensor e Coletar Dados**:
+   - O paciente posiciona o sensor para que o dispositivo IoT colete os dados de frequência cardíaca e SpO2.
+
+5. **Tratar e Enviar Dados**:
+   - O sistema processa os dados coletados para exibir os valores e identificar possíveis irregularidades. Caso detecte uma anomalia, uma notificação é enviada.
+
+6. **Detectar Irregularidades e Notificar**:
+   - Em caso de irregularidade nos dados, o sistema estende o caso de uso para enviar uma notificação de alerta via WhatsApp ao monitor responsável.
+
+Esse diagrama de casos de uso detalha claramente as funcionalidades principais e suas interações, alinhando-se com o propósito do sistema de monitoramento contínuo e notificação de emergência em casos críticos.

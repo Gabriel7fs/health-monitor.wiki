@@ -71,8 +71,7 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 # Casos de Uso
 
-![Caso_Uso_Final](https://github.com/user-attachments/assets/0feae329-bfa9-4f79-8f59-913e8c6a309b)
-
+![Diagrama caso de uso](https://github.com/user-attachments/assets/f566a119-7c91-4e6c-8ae1-30f4aebadff7)
 
 **Atores**:
 - **Monitor**: Usuário responsável por visualizar os dados de batimentos e saturação e receber alertas em caso de irregularidades.

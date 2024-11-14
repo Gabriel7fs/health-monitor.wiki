@@ -111,5 +111,89 @@ Para gerar um APK (Android Package) da sua aplicação Ionic, siga os passos aba
 
 ## Montando Sensor
 
-Coming soon
+### Componentes Necessários para uso
+
+Para o desenvolvimento do sensor serão necessário os seguintes componentes:
+
+1. Placa Microcontrolador esp32
+2. Protoboard de 400 pinos
+3. Kit jumpers macho-macho
+4. Sensor de Batimentos Cardíacos e Oxigenação MAX30100
+
+### Sensor MAX30100 – Sensor de Batimento Cardíaco e Oxímetro
+
+O sensor MAX30100 utiliza dois LEDs (um vermelho e um infravermelho) e um fotodetector para medir a frequência cardíaca e a saturação de oxigênio no sangue. Os LEDs iluminam uma parte do corpo, como o dedo ou lóbulo da orelha, e o fotodetector capta a luz refletida. Durante a pulsação, o volume de sangue oxigenado aumenta, absorvendo mais luz infravermelha e permitindo maior passagem da luz vermelha. Quando o coração relaxa, o volume de sangue diminui, alterando a absorção de luz. Com essas variações, o sensor determina a frequência cardíaca e o nível de oxigênio no sangue.
+
+### Função dos Pinos
+
+![Captura de tela 2024-11-13 012446](https://github.com/user-attachments/assets/ac8b12fd-4ed8-4266-8a8e-1e62af66a5c1)
+
+**Vin:** Pino de alimentação com tensão entre 3,3V e 5V;
+
+**SCL:** Serial clock para sincronização da comunicação;
+
+**SDA:** Serial data para envio e recebimento de dados;
+
+**INT:** Pino que pode ser programado para gerar interrupções de pulso. Está em nível lógico alto. Quando ocorre uma interrupção, o pino é colocado em nível lógico baixo até que a interrupção seja parada;
+
+**IRD:** Pino para acionamento do LED infravermelho;
+
+**RD:** Pino para acionamento do LED vermelho;
+
+**GND:** Aterramento do sensor.
+
+### Sobre o MAX30100
+
+O sensor MAX30100 não funciona de forma ideal com o ESP32, devido às diferenças de nível lógico. O ESP32 utiliza níveis lógicos de 3,3V para suas portas digitais, enquanto o MAX30100 tem seus resistores pull-up conectados a um regulador de 1,8V. Isso cria um problema de comunicação, pois a tensão de 1,8V pode não ser reconhecida de forma confiável como um nível lógico alto pelo ESP32, que espera uma tensão próxima a 3,3V para interpretar como HIGH.
+
+Uma alternativa para contornar esse problema é realizando a remoção dos resistores da placa como na imagem abaixo
+
+![image](https://github.com/user-attachments/assets/e498ccab-2bd2-4a32-b057-02d850876cc5)
+
+Após essa alteração, basta montar o o protótipo da seguinte forma:
+
+![image](https://github.com/user-attachments/assets/08e18553-838e-498c-bd89-2956148a95e7)
+
+- O pino Vin do sensor deve ser conectado à entrada 3.3V do Arduino.
+- O pino SCL deve ser ligado à entrada SCL do Arduino.
+- O pino SDA deve ser conectado à entrada SDA do Arduino.
+- O pino INT deve ser conectado à porta digital 2 do Arduino.
+- O pino GND do sensor deve ser conectado ao GND do Arduino.
+
+### Configurando Arduino IDE para esp32 e baixando bibliotecas
+
+Para usar o ESP32 e o sensor MAX30100 na Arduino IDE, é necessário configurar corretamente a IDE e baixar as bibliotecas necessárias. Siga os passos abaixo para preparar o ambiente de desenvolvimento:
+
+### Configurando Arduino IDE para ESP32 e baixando bibliotecas
+
+1. **Instalar a Arduino IDE**:
+   - Baixe e instale a Arduino IDE a partir do [site oficial](https://www.arduino.cc/en/software).
+
+2. **Adicionar a Placa ESP32 à IDE**:
+   - Abra a Arduino IDE.
+   - Vá em **Arquivo** > **Preferências**.
+   - No campo **URLs Adicionais para Gerenciadores de Placas**, adicione a URL:
+     ```
+     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+     ```
+   - Clique em **OK**.
+
+![image](https://github.com/user-attachments/assets/b65a3b74-1b3a-40c7-9f86-a9776559e233)
+
+3. **Instalar o Suporte para ESP32**:
+   - Vá em **Ferramentas** > **Placa** > **Gerenciador de Placas**.
+   - Pesquise por **ESP32** e clique em **Instalar**.
+
+![image](https://github.com/user-attachments/assets/5474b19b-82a3-4899-bffc-c228a102d827)
+
+4. **Instalar bibliotecas necessárias**:
+   - Vá em **Sketch** > **Incluir Biblioteca** > **Gerenciar Bibliotecas**.
+   - Pesquise por **MAX30100** e instale a biblioteca.
+   - Certifique-se de ter a biblioteca **WiFi** e outras dependências instaladas.
+
+![image](https://github.com/user-attachments/assets/b37c7533-dcae-43e0-a305-03484770f406)
+
+Com essas etapas, a IDE Arduino estará configurada para programar o ESP32 e usar o sensor MAX30100.
+
+
 

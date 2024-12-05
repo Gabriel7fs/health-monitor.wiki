@@ -4,26 +4,21 @@ O modelo C4 é uma abordagem estruturada para descrever a arquitetura de softwar
 * **Contexto:** No nível de Contexto, o modelo descreve a visão geral 
 do sistema e sua interação com os usuários e outros sistemas.
 
-![ContextoNovo](https://github.com/user-attachments/assets/8aa9843d-74a2-4670-b395-17804c62b995)
+![Contexto_C4](https://github.com/user-attachments/assets/29abea7e-5757-487c-adbc-4b3a026f9a35)
 
 * **Container:** O nível de Contêiner detalha os principais 
 componentes de software que compõem o sistema e como eles 
 interagem.
 
-![ContainerNovo](https://github.com/user-attachments/assets/455c79d4-2168-4a79-9414-33f1e545011e)
+![Container_C4](https://github.com/user-attachments/assets/3805330e-19d2-482d-bca6-872c7808bb80)
 
 ![ContainerIOT drawio](https://github.com/user-attachments/assets/a0c4c949-f10b-42cd-b6d8-b2bbe4362c84)
-
-* **Componente:** No nível de Componente, o modelo detalha a 
-estrutura interna de cada contêiner.
-
-![ComponenteNovo](https://github.com/user-attachments/assets/aa71bc58-3e0d-4ee0-a4a3-fdec4134e570)
 
 # Modelo DER (Diagrama de Entidade-Relacionamento)
 
 O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que ilustra como as entidades em um sistema interagem entre si. Ele é amplamente utilizado no design de bancos de dados, pois oferece uma maneira clara e organizada de descrever a estrutura de um sistema, mostrando as entidades envolvidas, seus atributos, e os relacionamentos entre essas entidades.
 
-![DER](https://github.com/user-attachments/assets/d3c866ec-1014-45c7-9bfb-0966c4a47c4f)
+![DER](https://github.com/user-attachments/assets/f1c7f200-31d3-468e-807b-d4ca3030784c)
 
 **1. Entidade Paciente**
 
@@ -71,7 +66,7 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 # Casos de Uso
 
-![Diagrama caso de uso](https://github.com/user-attachments/assets/f566a119-7c91-4e6c-8ae1-30f4aebadff7)
+![Health_Monitor_Caso_de_uso](https://github.com/user-attachments/assets/5914aea7-8bd6-420d-85e9-5db60bcbbd98)
 
 **Atores**:
 - **Monitor**: Usuário responsável por visualizar os dados de batimentos e saturação e receber alertas em caso de irregularidades.
@@ -88,15 +83,23 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
    - Após o registro, o usuário pode fazer login. A autenticação é necessária para verificar as credenciais do usuário.
 
 3. **Acessar Monitor e Visualizar Dados**:
-   - O monitor pode acessar o sistema para visualizar os batimentos cardíacos e a saturação de um paciente.
+   - O usuário monitor/paciente pode acessar o sistema para visualizar os batimentos cardíacos e a saturação do paciente.
 
 4. **Posicionar o Sensor e Coletar Dados**:
    - O paciente posiciona o sensor para que o dispositivo IoT colete os dados de frequência cardíaca e SpO2.
 
-5. **Tratar e Enviar Dados**:
+5. **Coletar e Enviar Dados**:
    - O sistema processa os dados coletados para exibir os valores e identificar possíveis irregularidades. Caso detecte uma anomalia, uma notificação é enviada.
 
 6. **Detectar Irregularidades e Notificar**:
-   - Em caso de irregularidade nos dados, o sistema estende o caso de uso para enviar uma notificação de alerta via WhatsApp ao monitor responsável.
+   - Em caso de irregularidade nos dados, o sistema estende o caso de uso para enviar uma notificação de alerta.
 
-Esse diagrama de casos de uso detalha claramente as funcionalidades principais e suas interações, alinhando-se com o propósito do sistema de monitoramento contínuo e notificação de emergência em casos críticos.
+**Alertas de Irregularidade**
+
+O caso de uso Detectar bpm ou SpO2 Irregular avalia os dados recebidos (bpm e SpO2) e dispara os seguintes alertas quando condições específicas são detectadas:
+
+- Bradicardia (bpm < 60)
+
+- Taquicardia (bpm > 100):
+
+- Hipoxemia (SpO2 < 90%):

@@ -150,15 +150,14 @@ Uma alternativa para contornar esse problema é realizando a remoção dos resis
 
 ![image](https://github.com/user-attachments/assets/e498ccab-2bd2-4a32-b057-02d850876cc5)
 
-Após essa alteração, basta montar o o protótipo da seguinte forma:
+Após essa alteração, basta montar o protótipo da seguinte forma:
 
-![image](https://github.com/user-attachments/assets/08e18553-838e-498c-bd89-2956148a95e7)
+![WhatsApp Image 2024-12-08 at 18 35 28](https://github.com/user-attachments/assets/7ab4ca25-a7b7-412b-8dbb-13c2594c619a)
 
-- O pino Vin do sensor deve ser conectado à entrada 3.3V do Arduino.
-- O pino SCL deve ser ligado à entrada SCL do Arduino.
-- O pino SDA deve ser conectado à entrada SDA do Arduino.
-- O pino INT deve ser conectado à porta digital 2 do Arduino.
-- O pino GND do sensor deve ser conectado ao GND do Arduino.
+- O pino VIN do sensor deve ser conectado à entrada 3.3V do ESP32.
+- O pino SCL deve ser ligado à entrada GPIO 22 (D22) do ESP32.
+- O pino SDA deve ser conectado à entrada GPIO 21 (D21) do ESP32.
+- O pino GND do sensor deve ser conectado ao GND do ESP32.
 
 ### Configurando Arduino IDE para esp32 e baixando bibliotecas
 

@@ -66,40 +66,48 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 # Casos de Uso
 
-![Health_Monitor_Caso_de_uso](https://github.com/user-attachments/assets/5914aea7-8bd6-420d-85e9-5db60bcbbd98)
+![UseCase](https://github.com/user-attachments/assets/b34b8426-29ac-4a8f-8bdf-ca008fa23a5e)
 
-**Atores**:
-- **Monitor**: Usuário responsável por visualizar os dados de batimentos e saturação e receber alertas em caso de irregularidades.
-- **Paciente**: Usuário que utiliza o sensor para coletar dados de frequência cardíaca e SpO2.
-- **Sistema**: Responsável por autenticar, validar contas, processar e exibir os dados.
-- **Dispositivo IoT**: Sensor que coleta os dados de batimentos cardíacos e saturação do sangue.
+### **Atores:**
+1. **Monitor:**
+   - Usuário responsável por visualizar dados coletados, analisar informações e receber alertas de irregularidades.
 
-**Principais Casos de Uso**:
+2. **Paciente:**
+   - Usuário que utiliza o dispositivo IoT para realizar a coleta dos dados de saúde (frequência cardíaca e saturação de oxigênio).
 
-1. **Registrar-se e Validar Conta**:
-   - O monitor ou paciente realiza o registro, e o sistema inclui a validação da conta para garantir a autenticidade das informações.
+3. **Sistema:**
+   - Módulo central da aplicação responsável por validar, autenticar, processar e exibir os dados dos usuários. Também é responsável por detectar irregularidades e enviar alertas.
 
-2. **Fazer Login e Autenticar**:
-   - Após o registro, o usuário pode fazer login. A autenticação é necessária para verificar as credenciais do usuário.
+4. **Dispositivo IoT:**
+   - Sensor utilizado para coletar dados biométricos (frequência cardíaca e SpO2) e transmiti-los para o sistema.
 
-3. **Acessar Monitor e Visualizar Dados**:
-   - O usuário monitor/paciente pode acessar o sistema para visualizar os batimentos cardíacos e a saturação do paciente.
+### **Casos de Uso e Descrições:**
 
-4. **Posicionar o Sensor e Coletar Dados**:
-   - O paciente posiciona o sensor para que o dispositivo IoT colete os dados de frequência cardíaca e SpO2.
+#### 1. **Registrar-se e Validar Conta (`<<include>>`)**
+   - **Descrição:** Permite que monitores e pacientes criem suas contas no sistema. A validação da conta é um passo obrigatório para garantir a autenticidade e segurança das informações.
 
-5. **Coletar e Enviar Dados**:
-   - O sistema processa os dados coletados para exibir os valores e identificar possíveis irregularidades. Caso detecte uma anomalia, uma notificação é enviada.
+#### 2. **Fazer Login e Autenticar (`<<include>>`)**
+   - **Descrição:** Após o registro, os usuários podem acessar suas contas por meio do login. A autenticação é obrigatória para validar credenciais.
 
-6. **Detectar Irregularidades e Notificar**:
-   - Em caso de irregularidade nos dados, o sistema estende o caso de uso para enviar uma notificação de alerta.
+#### 3. **Acessar Monitor e Visualizar Dados (`<<include>>`)**
+   - **Descrição:** Monitores podem acessar o sistema para visualizar os dados biométricos dos pacientes, permitindo acompanhamento em tempo real.
 
-**Alertas de Irregularidade**
+#### 4. **Posicionar Sensor e Coletar Dados (`<<include>>`)**
+   - **Descrição:** Os pacientes posicionam o dispositivo IoT corretamente para iniciar a coleta de dados, essencial para o funcionamento do sistema.
 
-O caso de uso Detectar bpm ou SpO2 Irregular avalia os dados recebidos (bpm e SpO2) e dispara os seguintes alertas quando condições específicas são detectadas:
+#### 5. **Coletar e Enviar Dados (`<<include>>`)**
+   - **Descrição:** Os dados capturados pelo sensor são enviados ao sistema para tratamento, exibição e armazenamento.
 
-- Bradicardia (bpm < 60)
+#### 6. **Detectar Irregularidades e Alertar Monitor e Paciente (`<<include>>`, `<<extend>>`)**
+   - **Descrição:** O sistema verifica os dados processados em busca de irregularidades (como frequência cardíaca muito baixa ou saturação irregular). Caso sejam detectadas anomalias, o sistema estende sua funcionalidade para disparar um alerta tanto para o paciente quanto para o monitor.
 
-- Taquicardia (bpm > 100):
+### **Relacionamentos Identificados:**
 
-- Hipoxemia (SpO2 < 90%):
+- **`<<include>>`:** Indica que o caso de uso inclui obrigatoriamente outro caso. Exemplos:
+  - Registrar-se inclui Validar Conta.
+  - Fazer Login inclui Autenticar.
+  - Acessar Monitor inclui Visualizar Batimentos Cardíacos e Saturação.
+
+- **`<<extend>>`:** Indica uma funcionalidade opcional ou condicional que é realizada em um cenário específico. Exemplo:
+  - Detectar Irregularidade estende Alertar Monitor e Paciente, já que o alerta é disparado apenas quando uma irregularidade é detectada.
+

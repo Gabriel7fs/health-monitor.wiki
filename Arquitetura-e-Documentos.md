@@ -83,31 +83,33 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 ### **Casos de Uso e Descrições:**
 
-#### 1. **Registrar-se e Validar Conta (`<<include>>`)**
+#### 1. **Realizar cadastro e Validar Conta (`<<include>>`)**
    - **Descrição:** Permite que monitores e pacientes criem suas contas no sistema. A validação da conta é um passo obrigatório para garantir a autenticidade e segurança das informações.
 
-#### 2. **Fazer Login e Autenticar (`<<include>>`)**
+#### 2. **Realizar login e Autenticar (`<<include>>`)**
    - **Descrição:** Após o registro, os usuários podem acessar suas contas por meio do login. A autenticação é obrigatória para validar credenciais.
 
-#### 3. **Acessar Monitor e Visualizar Dados (`<<include>>`)**
-   - **Descrição:** Monitores podem acessar o sistema para visualizar os dados biométricos dos pacientes, permitindo acompanhamento em tempo real.
+#### 3. **Acessar Monitor, Visualizar bpm e SpO2 (`<<extend>>`)**
+   - **Descrição:** Monitores podem acessar o sistema para visualizar os dados biométricos dos pacientes, permitindo acompanhamento remoto.
 
-#### 4. **Posicionar Sensor e Coletar Dados (`<<include>>`)**
+#### 4. **Visualizar bpm e SpO2, Analisar e exibir dados (`<<include>>`)**
+   - **Descrição:** Após o sistema tratar ele irá exibir os dados permitindo que os usuário possam estar visualizando.
+
+#### 5. **Analisar e exibir dados, Coletar e enviar bpm e SpO2 (`<<include>>`)**
+   - **Descrição:** Os dados capturados pelo sensor são enviados ao sistema para análise, exibição e armazenamento.
+
+#### 6. **Posicionar Sensor, Coletar e enviar bpm e SpO2 (`<<include>>`)**
    - **Descrição:** Os pacientes posicionam o dispositivo IoT corretamente para iniciar a coleta de dados, essencial para o funcionamento do sistema.
 
-#### 5. **Coletar e Enviar Dados (`<<include>>`)**
-   - **Descrição:** Os dados capturados pelo sensor são enviados ao sistema para tratamento, exibição e armazenamento.
-
-#### 6. **Detectar Irregularidades e Alertar Monitor e Paciente (`<<include>>`, `<<extend>>`)**
-   - **Descrição:** O sistema verifica os dados processados em busca de irregularidades (como frequência cardíaca muito baixa ou saturação irregular). Caso sejam detectadas anomalias, o sistema estende sua funcionalidade para disparar um alerta tanto para o paciente quanto para o monitor.
+#### 7. **Analisar e exibir dados, Identificar bpm ou Spo2 irregular e Alertar Monitor e Paciente (`<<extend>>`, `<<include>>`)**
+   - **Descrição:** O sistema verifica os dados processados em busca de irregularidades. Caso sejam detectadas anomalias, o sistema inclui sua funcionalidade para disparar um alerta tanto para o paciente quanto para o monitor.
 
 ### **Relacionamentos Identificados:**
 
 - **`<<include>>`:** Indica que o caso de uso inclui obrigatoriamente outro caso. Exemplos:
   - Registrar-se inclui Validar Conta.
   - Fazer Login inclui Autenticar.
-  - Acessar Monitor inclui Visualizar Batimentos Cardíacos e Saturação.
 
 - **`<<extend>>`:** Indica uma funcionalidade opcional ou condicional que é realizada em um cenário específico. Exemplo:
-  - Detectar Irregularidade estende Alertar Monitor e Paciente, já que o alerta é disparado apenas quando uma irregularidade é detectada.
+  - Analisar e exibir dados estende Identificar bpm ou Spo2 irregular, pois pode ou não ser identificado irregularidades na FC ou SpO2 do usuário paciente.
 

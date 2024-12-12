@@ -66,7 +66,7 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 # Casos de Uso
 
-![UseCase](https://github.com/user-attachments/assets/b34b8426-29ac-4a8f-8bdf-ca008fa23a5e)
+![Use_Case](https://github.com/user-attachments/assets/8c0bbedd-d86c-486c-95a1-4c4166655d5a)
 
 ### **Atores:**
 1. **Monitor:**

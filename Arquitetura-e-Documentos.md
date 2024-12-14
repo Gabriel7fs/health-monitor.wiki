@@ -66,7 +66,7 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 
 # Casos de Uso
 
-![NovoUseCase drawio](https://github.com/user-attachments/assets/d7364c06-0560-4963-8be6-306c0fec2f64)
+![Use case final](https://github.com/user-attachments/assets/0b3583ef-f22a-4108-9de0-454192ddfa78)
 
 ### **Atores:**
 
@@ -99,10 +99,7 @@ O Diagrama de Entidade-Relacionamento (DER) é uma representação gráfica que 
 #### 5. **Analisar e exibir dados, Coletar e enviar bpm e SpO2 (`<<include>>`)**
    - **Descrição:** Os dados capturados pelo sensor são enviados ao sistema para análise, exibição e armazenamento.
 
-#### 6. **Posicionar Sensor, Coletar e enviar bpm e SpO2 (`<<include>>`)**
-   - **Descrição:** Os pacientes posicionam o dispositivo IoT corretamente para iniciar a coleta de dados, essencial para o funcionamento do sistema.
-
-#### 7. **Analisar e exibir dados, Identificar bpm ou Spo2 irregular e Alertar Monitor e Paciente (`<<extend>>`, `<<include>>`)**
+#### 6. **Analisar e exibir dados, Identificar bpm ou Spo2 irregular e Alertar Monitor e Paciente (`<<extend>>`, `<<include>>`)**
    - **Descrição:** O sistema verifica os dados processados em busca de irregularidades. Caso sejam detectadas anomalias, o sistema inclui sua funcionalidade para disparar um alerta tanto para o paciente quanto para o monitor.
 
 ### **Relacionamentos Identificados:**
